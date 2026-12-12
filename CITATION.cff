@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these verified Python labs or derivations in research, teaching, or desk tooling, please cite this repository."
+type: software
+title: "Actuarial Ruin Theory & SOA/CAS Stochastic Risk Mathematics — Verified Python Companion Laboratories"
+authors:
+  - name: "RS Monographs Editorial Desk"
+    website: "https://rsmonographs.com"
+repository-code: "https://github.com/rs-monographs/actuarial-ruin-cramer-lundberg-python"
+url: "https://rsmonographs.com"
+abstract: "SOA/CAS actuarial math in Python: Cramer-Lundberg ruin bounds, adjustment coefficient R, Panjer recursion, force of mortality, and Thiele ODE."
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - "actuarial-science"
+  - "ruin-theory"
+  - "cramer-lundberg"
+  - "panjer-recursion"
+  - "risk-theory"
+  - "insurance"
+  - "reinsurance"
+  - "stochastic-processes"
+  - "markov-chains"
+  - "soa"
+  - "cas"
+  - "python"
